@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A262181](https://oeis.org/A262181), Poonen and Rubinstein 1998, Lemma 2: **verified** (2026-11-29: the guide's own check: source read, application checked, live entry compared (29 Nov 2026 WITA); the entry lacks the reference). Certificate: complete.
+- [A262181](https://oeis.org/A262181), Poonen and Rubinstein 1998, Lemma 2: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-present. A321415 states a(p) = 2 for the zero-sum multisets and the entry's own formula (Howroyd 2018) then gives a(p) = 1; proof source: Poonen). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
