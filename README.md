@@ -1,7 +1,7 @@
 # OEIS A262181: reference for prime-sided polygons (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 3 Dec 2026).
+**OEIS status: not submitted** (lab registry, 4 Dec 2026).
 
 - [A262181](https://oeis.org/A262181), Poonen and Rubinstein 1998, Lemma 2: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-present. A321415 states a(p) = 2 for the zero-sum multisets and the entry's own formula (Howroyd 2018) then gives a(p) = 1; proof source: Poonen). Certificate: complete.
 
